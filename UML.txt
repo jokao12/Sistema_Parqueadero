@@ -1,0 +1,6 @@
+@startuml
+Client --> Server : Enviar datos carros
+Client --> DLL : Generar placa
+DLL --> Client : Retorna placa
+Python --> Server : Recibe datos y actualiza tablero
+@enduml
